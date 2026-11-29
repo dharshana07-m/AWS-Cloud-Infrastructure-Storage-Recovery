@@ -12,7 +12,6 @@ The infrastructure was deployed using Amazon VPC, EC2, S3, EBS, and CloudWatch, 
 - Amazon EC2
 - Amazon S3
 - Amazon EBS
-- AWS IAM
 - Amazon CloudWatch
 - Ubuntu Linux
 - Apache Web Server
@@ -62,5 +61,5 @@ The infrastructure was deployed using Amazon VPC, EC2, S3, EBS, and CloudWatch, 
 
 Completed practical implementation. Documentation and screenshots are being organized.
 
-BY: Dharshana M.  
+By: Dharshana M.  
 Focus: Cloud Computing | AWS | Linux | DevOps
